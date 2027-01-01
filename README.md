@@ -2,7 +2,7 @@
 
 # Lab Secure
 
-**A mobile app that confirms who is entering a laboratory by listening to them.** The user reads a random sentence aloud. The app checks that the words are right, then a deep learning model checks that the voice belongs to the account owner.
+**A mobile app that confirms who is entering a laboratory by listening to them.** It integrates voice identification with automatic speech recognition (ASR) to authenticate users' identities. The user reads a random sentence aloud. ASR checks that they said the right words, then a deep learning model checks that the voice belongs to the account owner.
 
 Graduation project, B.Sc. in Computer Science, Qassim University, 2024.
 Original title: *Voice-Based User Identification and ASR Technology for Authentication Checkpoints.*
